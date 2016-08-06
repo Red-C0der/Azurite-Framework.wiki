@@ -34,6 +34,8 @@ So, you're still reading? Then let's start writing a hook. (I guess that at this
 
 ## Writing the hook
 
+### System things
+
 After you have opened the `hooks.py` file (not the template) insert this block of code at the top:
 
 ```python
@@ -77,6 +79,22 @@ self.dependencies = {
     }
 ```
 
+### Adding functionality
 
+So, at this point if you did everything right, your hook should get loaded into the system without any errors.
+If so, you can start adding some functionality by adding one or more of these methods to the `CustomHook` class:
+
+* `def hook_pre_all(self, *args, **kwargs)` - Gets called before every method with all arguments of the method.
+* `def hook_post_all(self, *args, **kwargs)` - Gets called after every method with all arguments of the method.
+* `def hook_pre_methodname(self, *args, **kwargs)` - Gets called before every call othe the `methodname` method.
+* `def hook_post_methodname(self, *args, **kwargs)` - Same as above but gets called after the method has finished.
+
+Inside these methods there is plenty of space for your code to rest, which can make use of the *args and **kwargs which are passed on by the original method.
+
+Usually *args (which is a tuple) looks like this:
+```python
+(azurite_instance, method args, ...)
+```
+So it's possible to make use of the azurite instance and call other methods if needed.
 
 
