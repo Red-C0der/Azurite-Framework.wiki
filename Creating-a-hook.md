@@ -36,7 +36,7 @@ So, you're still reading? Then let's start writing a hook. (I guess that at this
 
 After you have opened the `hooks.py` file (not the template) insert this block of code at the top:
 
-```
+```python
 # coding: utf-8
 import os,sys,inspect
 sys.path.insert(0,os.path.dirname(os.path.dirname(os.path.abspath(inspect.getfile(inspect.currentframe()))))) 
@@ -47,12 +47,12 @@ This will allow you to use special characters, let you import the `Hook.py` temp
 
 Next up you should insert this block:
 
-```
+```python
 class CustomHook(Hook):
     def __post_init__(self):
-        self.name = 'Hello World Hook'
-        self.identifier = 'tk.red_c0der.helloworld'
-        self.description = 'My awesome hook!'
+        self.name = 'A unique name to describe your hook'
+        self.identifier = 'com.myname.shortname'
+        self.description = 'A short and snappy description of your hooks functionality'
         self.version = '1.0.0'
         self.target_version = '1.0.0'
         self.target_os = ['osx', 'linux', 'windows', 'ios', 'android']
@@ -63,8 +63,19 @@ class CustomHook(Hook):
             }
 ```
 
+Here you can change some values. Here's a description of the more complicated ones:
 
+`self.target_version` - This sets the version of azurite your hook is made for and there for work fine with that version.
+`self.target_os` - Defines the supported operating systems. Just remove one from the list, if it doesn't support your hook.
+`self.dependencies` - Here you can add other hook / modules or python modules, which need to be installed in order for your hook to be loaded and work properly. To add a dependency, add the identifier as a string to the list corresponding to the correct type (So for a module, add the identifier to the `modules` key inside the dict). Here is an example:
 
+```python
+self.dependencies = {
+    'hooks': ['tk.red_c0der.logger'],
+    'modules': ['com.myname.shortname'],
+    'python_modules': ['termcolor', 'os', 'custompythonmodule']
+    }
+```
 
 
 
