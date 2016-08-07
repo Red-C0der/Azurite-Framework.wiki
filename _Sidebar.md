@@ -1,5 +1,5 @@
 1. [Home](https://github.com/Red-C0der/Azurite-Framework/wiki)
 2. [Hooks](Google)
-  1. [Writing a hook](https://github.com/Red-C0der/Azurite-Framework/wiki/Creating-a-hook)
+  1. [Writing a hook](https://github.com/Red-C0der/Azurite-Framework/wiki/Writing-a-hook)
 3. [Modules](Google)
   1. [Writing a module](Google)
