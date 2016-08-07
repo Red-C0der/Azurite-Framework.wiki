@@ -1,4 +1,4 @@
-1. [Home](Google)
+1. [Home](https://github.com/Red-C0der/Azurite-Framework/wiki)
 2. [Hooks](Google)
   1. [Writing a hook](Google)
 3. [Modules](Google)
