@@ -1,4 +1,4 @@
-# Creating a hook
+# Writing a hook
 
 ### File structure
 
