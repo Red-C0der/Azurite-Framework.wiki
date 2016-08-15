@@ -12,7 +12,8 @@ Your directory structure should look something like this now:
 Azurite/   # Top level directory
     hooks/   # Holds all hooks and the Hook template class
         com.myname.shortname/   # Your hook
-            hook.py   # The code of your hook
+            info.py    # Holds information used for repos and to load the hook
+            uniqueshortname.py   # The code of your hook
         Hook.py   # Hook template
         ...
     modules/
