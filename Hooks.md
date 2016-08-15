@@ -2,4 +2,6 @@
 
 ### What are they?
 
-Basically the Azurite hooking system allows you to hook into methods either directly from azurite or a loaded module and run your own code to enhance that method.
+Hooks are methods you can write inside the CustomHook class which can be called before and after specific methods of Azurite or all of them.
+
+This can be used to enhance certain methods from either the vanilla Azurite class or a loaded module to add functionality to it.
